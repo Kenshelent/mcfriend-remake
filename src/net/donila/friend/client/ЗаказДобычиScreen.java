@@ -22,6 +22,11 @@ public final class ЗаказДобычиScreen extends HandledScreen<Заказ
         this.backgroundWidth = ШИРИНА;
         this.backgroundHeight = ВЫСОТА;
         this.playerInventoryTitleY = ВЫСОТА - 94;
+    }
+
+    @Override
+    protected void init() {
+        super.init();
         this.число = new TextFieldWidget(this.textRenderer, this.x + 8, this.y + 45, 60, 16, Text.literal("количество"));
         this.число.setMaxLength(4);
         this.число.setText("64");
